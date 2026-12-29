@@ -1,0 +1,33 @@
+BUILD VERIFICATION
+1. npm ci
+2. npx tsx scripts/sync-projects.ts
+3. npx tsx scripts/generate-seo.ts
+4. npx tsx scripts/verify-atelier-core.ts pre
+5. npm run build
+6. npx tsx scripts/verify-atelier-core.ts post
+The GitHub workflow runs these in the same order.
+
+To run steps 2-4 automatically on every local build, add these to package.json scripts:
+  "prebuild": "tsx scripts/sync-projects.ts && tsx scripts/generate-seo.ts && tsx scripts/verify-atelier-core.ts pre"
+  "postbuild": "tsx scripts/verify-atelier-core.ts post"
+
+BEFORE YOU PUBLISH
+- Replace the sample identity, email, socials, clients, testimonials and metrics.
+- Set siteUrl in config/seo.config.ts.
+- Update the title and meta tags in index.html. Set og:image to your absolute URL.
+- Set your creator credit with scripts/encode-credit.ts, paste the two values into
+  src/lib/core/atelier-tokens.ts, and update the banner in index.html and the LICENSE.
+
+GITHUB PAGES
+Push to main, then Settings > Pages > Source: GitHub Actions.
+
+VERCEL AND CLOUDFLARE PAGES
+Build command: npm run build. Output directory: dist.
+
+CUSTOM DOMAIN
+GitHub Pages: add public/CNAME containing your domain, then point a CNAME record
+to <user>.github.io. Vercel and Cloudflare: add the domain in project settings.
+
+ROUTING
+Pages use hash routes (/#/work), so no server rewrites are needed. Search engines
+index the site as one page. Use a prerendering framework if each route must rank.

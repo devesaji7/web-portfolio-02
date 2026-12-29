@@ -1,0 +1,33 @@
+# Elliot Marsh
+> Product & Brand Designer. Lisbon, Portugal. Booking projects for next quarter.
+
+## Specialties
+- Product UX
+- Design systems
+- Brand identity
+- Mobile app design
+- Redesigns
+
+## Case studies
+- [Courtside sports community](https://example.com/#/work/courtside): A social app for amateur players, from name lockup to live match cards and store screenshots. Outcome: 4.8 store rating at launch
+- [Harvest Supply checkout](https://example.com/#/work/harvest-supply): A wholesale grocery checkout rebuilt from six screens into three, with delivery slots decided up front. Outcome: +38% checkout completion
+- [Ledgerline finance workspace](https://example.com/#/work/ledgerline): A dense accounting tool redesigned around the questions finance leads ask each morning, on one shared system. Outcome: One design system across 4 apps
+- [North Bean identity](https://example.com/#/work/north-bean): A roaster identity built on two blocks of colour that survive cups, bags and a phone icon. Outcome: Rolled out to 3 shops
+- [Wayfare stays and trips](https://example.com/#/work/wayfare): Search, booking and host messaging joined into one trip timeline. Outcome: 22% fewer booking questions
+
+## Visual systems
+- North Bean packaging (Packaging, 2025)
+- Form Week posters (Poster, 2024)
+- Field Office campaign (Identity, 2023)
+- Skyward annual report (Editorial, 2023)
+- Studio monogram (Logo, 2022)
+- Field Office portraits (Art direction, 2022)
+
+## Contact
+- Email: hello@example.com
+- dribbble: https://dribbble.com
+- behance: https://behance.net
+- figma: https://figma.com/@figma
+- github: https://github.com
+- linkedin: https://linkedin.com
+- instagram: https://instagram.com
