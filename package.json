@@ -1,7 +1,7 @@
 {
-  "name": "react-vite-tailwind",
+  "name": "tactile-atelier-portfolio",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -38,7 +38,7 @@
     "tailwindcss": "4.1.17",
     "tsx": "^4.23.17",
     "typescript": "5.9.3",
-    "vite": "7.3.7",
+    "vite": "^7.3.8",
     "vite-plugin-singlefile": "2.3.0"
   }
 }
