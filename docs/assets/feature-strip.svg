@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Single-file build, Markdown content, SEO built in">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12475c"/>
+      <stop offset="1" stop-color="#0a2c3a"/>
+    </linearGradient>
+    <linearGradient id="goldline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb000" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffb000"/>
+      <stop offset="1" stop-color="#ffb000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="#0f3a4a"/>
+  <rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#ffb000" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Consolas, monospace" font-size="13" letter-spacing="6" fill="#ffb000">◆  UNDER THE HOOD  ◆</text>
+  <line x1="180" y1="72" x2="1020" y2="72" stroke="url(#goldline)" stroke-width="1.5"/>
+
+  <!-- card 1 : single file -->
+  <g transform="translate(48,96)">
+    <rect width="344" height="164" rx="16" fill="url(#card)" stroke="#f4f1e8" stroke-opacity="0.14"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" repeatCount="indefinite"/>
+      <circle cx="52" cy="48" r="26" fill="none" stroke="#ffb000" stroke-width="2"/>
+      <path d="M40 40 h24 M40 51 h24 M40 62 h15" stroke="#ffd34d" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <text x="92" y="44" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f1e8">Single-file build</text>
+    <text x="92" y="66" font-family="Arial, sans-serif" font-size="12.5" letter-spacing="1" fill="#9fb8c0">ONE HTML FILE · NO REWRITES</text>
+    <text x="26" y="112" font-family="Arial, sans-serif" font-size="14" fill="#c9d8dd">JS, CSS and images inlined by</text>
+    <text x="26" y="134" font-family="Arial, sans-serif" font-size="14" fill="#c9d8dd">vite-plugin-singlefile. Hash routing</text>
+    <text x="26" y="152" font-family="Consolas, monospace" font-size="11" fill="#ffb000">dist/index.html → any host</text>
+  </g>
+
+  <!-- card 2 : markdown -->
+  <g transform="translate(428,96)">
+    <rect width="344" height="164" rx="16" fill="url(#card)" stroke="#f4f1e8" stroke-opacity="0.14"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" begin="-1.6s" repeatCount="indefinite"/>
+      <circle cx="52" cy="48" r="26" fill="none" stroke="#ffb000" stroke-width="2"/>
+      <text x="52" y="56" text-anchor="middle" font-family="Consolas, monospace" font-size="17" font-weight="700" fill="#ffd34d">MD</text>
+    </g>
+    <text x="92" y="44" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f1e8">Markdown content</text>
+    <text x="92" y="66" font-family="Arial, sans-serif" font-size="12.5" letter-spacing="1" fill="#9fb8c0">CASE STUDIES + JOURNAL</text>
+    <text x="26" y="112" font-family="Arial, sans-serif" font-size="14" fill="#c9d8dd">Drop a .md file with frontmatter.</text>
+    <text x="26" y="134" font-family="Arial, sans-serif" font-size="14" fill="#c9d8dd">Hotspots, metrics, essays — no CMS.</text>
+    <text x="26" y="152" font-family="Consolas, monospace" font-size="11" fill="#ffb000">content/work · content/journal</text>
+  </g>
+
+  <!-- card 3 : SEO -->
+  <g transform="translate(808,96)">
+    <rect width="344" height="164" rx="16" fill="url(#card)" stroke="#f4f1e8" stroke-opacity="0.14"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" begin="-3.2s" repeatCount="indefinite"/>
+      <circle cx="52" cy="48" r="26" fill="none" stroke="#ffb000" stroke-width="2"/>
+      <circle cx="46" cy="44" r="9" fill="none" stroke="#ffd34d" stroke-width="3"/>
+      <path d="M53 51 L63 61" stroke="#ffd34d" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <text x="92" y="44" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#f4f1e8">SEO, generated</text>
+    <text x="92" y="66" font-family="Arial, sans-serif" font-size="12.5" letter-spacing="1" fill="#9fb8c0">SITEMAP · RSS · LLMS.TXT · OG</text>
+    <text x="26" y="112" font-family="Arial, sans-serif" font-size="14" fill="#c9d8dd">One canonical URL drives every</text>
+    <text x="26" y="134" font-family="Arial, sans-serif" font-size="14" fill="#c9d8dd">meta tag and crawler file.</text>
+    <text x="26" y="152" font-family="Consolas, monospace" font-size="11" fill="#ffb000">build → verify-atelier-core</text>
+  </g>
+
+  <g fill="#ffb000">
+    <circle cx="576" cy="282" r="4"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="600" cy="282" r="4"><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="624" cy="282" r="4"><animate attributeName="opacity" values="1;0.2;1" dur="2s" begin="-1.3s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

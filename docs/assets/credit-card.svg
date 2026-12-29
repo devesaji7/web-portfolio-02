@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Template credit — Sajitha Heshan, @heshansajitha">
+  <defs>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14506b"/>
+      <stop offset="0.5" stop-color="#0f3a4a"/>
+      <stop offset="1" stop-color="#071f2b"/>
+    </linearGradient>
+    <linearGradient id="goldborder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb000"/>
+      <stop offset="0.35" stop-color="#ffe08a"/>
+      <stop offset="0.65" stop-color="#ff8a00"/>
+      <stop offset="1" stop-color="#ffb000"/>
+    </linearGradient>
+    <linearGradient id="chipgrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd34d"/>
+      <stop offset="1" stop-color="#ff9500"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb000" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#ffb000" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardclip"><rect x="30" y="30" width="1140" height="340" rx="28"/></clipPath>
+  </defs>
+
+  <rect x="30" y="30" width="1140" height="340" rx="28" fill="url(#cardbg)"/>
+  <g clip-path="url(#cardclip)">
+    <circle cx="1060" cy="60" r="240" fill="url(#glow)">
+      <animate attributeName="r" values="205;250;205" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="110" cy="360" r="190" fill="url(#glow)" opacity="0.65">
+      <animate attributeName="r" values="160;200;160" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <g stroke="#f4f1e8" stroke-opacity="0.05">
+      <path d="M230 30V370M430 30V370M630 30V370M830 30V370M1030 30V370"/>
+      <path d="M30 130H1170M30 230H1170M30 330H1170"/>
+    </g>
+    <g fill="none" stroke="#ffb000">
+      <circle cx="985" cy="155" r="22" stroke-opacity="0.55" stroke-width="2">
+        <animate attributeName="cy" values="155;140;155" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M1062 168 l15 24 h-30 Z" stroke-opacity="0.55" stroke-width="2">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M30 330 Q 320 300 600 330 T 1170 330 V370 H30 Z" fill="#ffb000" opacity="0.08">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M30 330 Q 320 300 600 330 T 1170 330 V370 H30 Z;
+                M30 330 Q 320 358 600 330 T 1170 330 V370 H30 Z;
+                M30 330 Q 320 300 600 330 T 1170 330 V370 H30 Z"/>
+    </path>
+    <rect x="-300" y="0" width="260" height="400" fill="url(#shine)" transform="skewX(-18)">
+      <animate attributeName="x" values="-360;1520" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="30" y="30" width="1140" height="340" rx="28" fill="none" stroke="url(#goldborder)" stroke-width="2.5">
+    <animate attributeName="stroke-opacity" values="1;0.65;1" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="44" y="44" width="1112" height="312" rx="20" fill="none" stroke="#ffb000" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 7">
+    <animate attributeName="stroke-dashoffset" from="130" to="0" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- header row -->
+  <g transform="translate(84,74)">
+    <rect width="52" height="52" rx="10" fill="#ffb000"/>
+    <text x="26" y="39" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="900" fill="#0f3a4a">A</text>
+    <text x="70" y="24" font-family="Consolas, monospace" font-size="12" letter-spacing="4" fill="#ffb000">TEMPLATE ARCHITECTURE · CREDIT</text>
+    <text x="70" y="46" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#f4f1e8">TACTILE ATELIER PORTFOLIO</text>
+  </g>
+  <g transform="translate(916,80)">
+    <rect width="200" height="36" rx="18" fill="#0f3a4a" fill-opacity="0.55" stroke="#ffb000" stroke-width="1.5"/>
+    <text x="100" y="23" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" letter-spacing="1.5" fill="#ffd34d">MIT · OPEN SOURCE</text>
+  </g>
+
+  <!-- chip + contactless -->
+  <g transform="translate(84,178)">
+    <rect width="74" height="54" rx="10" fill="url(#chipgrad)"/>
+    <path d="M0 18H26M0 36H26M74 18H48M74 36H48M26 0V54M48 0V54" stroke="#0f3a4a" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+    <g fill="none" stroke="#ffb000" stroke-width="3" stroke-linecap="round" opacity="0.9">
+      <path d="M100 16a26 26 0 0 1 0 22"/><path d="M112 9a38 38 0 0 1 0 36"/>
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- name block -->
+  <text x="84" y="272" font-family="Consolas, monospace" font-size="13" letter-spacing="5" fill="#ffb000">DESIGNED + ENGINEERED BY</text>
+  <text x="82" y="322" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="900" letter-spacing="2" fill="#f4f1e8">Sajitha Heshan</text>
+  <text x="84" y="350" font-family="Consolas, monospace" font-size="17" letter-spacing="1" fill="#ffd34d">@heshansajitha</text>
+
+  <!-- right meta -->
+  <g font-family="Consolas, monospace" font-size="14" fill="#c9d8dd">
+    <text x="1116" y="258" text-anchor="end">GITHUB</text>
+    <text x="1116" y="282" text-anchor="end" fill="#f4f1e8" font-weight="700">github.com/heshansajitha</text>
+    <text x="1116" y="312" text-anchor="end">THIS REPOSITORY</text>
+    <text x="1116" y="336" text-anchor="end" fill="#f4f1e8" font-weight="700">devesaji7/web-portfolio-02</text>
+  </g>
+  <rect x="1030" y="216" width="86" height="5" rx="2.5" fill="url(#goldborder)">
+    <animate attributeName="width" values="86;40;86" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <!-- corner screws -->
+  <g fill="#ffb000" opacity="0.8">
+    <circle cx="62" cy="62" r="3.5"/><circle cx="1138" cy="62" r="3.5"/>
+    <circle cx="62" cy="338" r="3.5"/><circle cx="1138" cy="338" r="3.5"/>
+  </g>
+</svg>
